@@ -1,0 +1,39 @@
+
+#feature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    max-width: 280px;
+}
+
+#about-img{
+    border-radius: 50%;
+    background-color: #F0E9E0;
+    width: 60px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#about-img img{
+    width: 25px;
+}
+
+#about-desc{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    align-items: flex-start;
+    gap: 5px;
+    text-align: left;
+    max-width: 100%; 
+    word-break: break-word; 
+}
+
+#about-desc p {
+    margin: 0 !important; /* Clear default browser paragraph margins to maintain layout crispness */
+    text-align: left;
+    font-size: 14px; 
+}

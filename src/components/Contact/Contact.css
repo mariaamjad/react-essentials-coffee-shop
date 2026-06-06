@@ -1,0 +1,14 @@
+
+#contact {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+#contact img {
+    width: 18px;
+}
+
+#contact p{
+    font-size: 14px;
+}
